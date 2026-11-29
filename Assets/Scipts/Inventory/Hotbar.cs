@@ -220,7 +220,7 @@ public class Hotbar : MonoBehaviour
 
         ItemData item = items[selectedSlot];
         //Transform cam = hand.transform;
-        Vector3 pos = hand.position;
+        Vector3 pos = hand.position + hand.forward * 0.5f + Vector3.up * 0.2f;
     
         GameObject droppedItem = Instantiate(item.worldObject, pos, Quaternion.identity);
     

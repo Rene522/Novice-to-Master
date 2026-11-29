@@ -103649,7 +103649,7 @@ MonoBehaviour:
   spinner: {fileID: 1018150851}
   manager: {fileID: 1241632109}
   DebugTestMode: 0
-  playerdebug: {fileID: 0}
+  playerDebug: {fileID: 0}
 --- !u!114 &1018150851
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -111854,6 +111854,7 @@ MonoBehaviour:
   - {fileID: 0}
   manager: {fileID: 1241632109}
   DebugMode: 0
+  playerDebug: {fileID: 0}
 --- !u!114 &1064014699
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -208432,7 +208433,7 @@ MonoBehaviour:
   spinner: {fileID: 2292052632427025558}
   manager: {fileID: 5353418433876040556}
   DebugTestMode: 1
-  playerdebug: {fileID: 0}
+  playerDebug: {fileID: 0}
 --- !u!23 &62774827486506299
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -208730,7 +208731,7 @@ MonoBehaviour:
   spinner: {fileID: 631885921940174797}
   manager: {fileID: 5038745523374648433}
   DebugTestMode: 1
-  playerdebug: {fileID: 0}
+  playerDebug: {fileID: 0}
 --- !u!23 &193690065456987310
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -212628,7 +212629,7 @@ MonoBehaviour:
   spinner: {fileID: 7705690920589960368}
   manager: {fileID: 265495294887669545}
   DebugTestMode: 1
-  playerdebug: {fileID: 0}
+  playerDebug: {fileID: 0}
 --- !u!212 &2216492164683458449
 SpriteRenderer:
   serializedVersion: 2
@@ -214761,6 +214762,7 @@ MonoBehaviour:
   - {fileID: 0}
   manager: {fileID: 5038745523374648433}
   DebugMode: 1
+  playerDebug: {fileID: 0}
 --- !u!4 &3154208771776836796
 Transform:
   m_ObjectHideFlags: 0
@@ -214999,7 +215001,7 @@ MonoBehaviour:
   spinner: {fileID: 1169695705226599382}
   manager: {fileID: 8676799741190655581}
   DebugTestMode: 1
-  playerdebug: {fileID: 0}
+  playerDebug: {fileID: 0}
 --- !u!65 &3260756866881124200
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -215596,6 +215598,10 @@ PrefabInstance:
     - target: {fileID: 8321455487549713520, guid: 9b450ec2f3f1a4c4898820df8cadcf16, type: 3}
       propertyPath: m_Name
       value: Rock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8321455487549713520, guid: 9b450ec2f3f1a4c4898820df8cadcf16, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -218186,6 +218192,7 @@ MonoBehaviour:
   - {fileID: 0}
   manager: {fileID: 265495294887669545}
   DebugMode: 1
+  playerDebug: {fileID: 0}
 --- !u!33 &5042822777594827082
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -220366,6 +220373,7 @@ MonoBehaviour:
   - {fileID: 0}
   manager: {fileID: 5353418433876040556}
   DebugMode: 1
+  playerDebug: {fileID: 0}
 --- !u!23 &6212459399785554001
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -224572,6 +224580,7 @@ MonoBehaviour:
   - {fileID: 0}
   manager: {fileID: 8676799741190655581}
   DebugMode: 1
+  playerDebug: {fileID: 0}
 --- !u!4 &8313261080483010585
 Transform:
   m_ObjectHideFlags: 0
