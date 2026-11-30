@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
@@ -10,7 +11,10 @@ public class LeverPull : MonoBehaviour
     [SerializeField] private float sensitivity;
     [SerializeField] private float maxPull;
     [SerializeField] private float minPull;
-    
+
+    [SerializeField] private bool isResetable;
+
+    [SerializeField] private int resetSeconds;
     [SerializeField] private UnityEvent onLeverPulled;
     [SerializeField] private UnityEvent onInteractionFinished;
 
@@ -48,6 +52,8 @@ public class LeverPull : MonoBehaviour
         }
 
         else { return; }
+
+
     }
 
     public void FinishInteraction()
@@ -57,6 +63,16 @@ public class LeverPull : MonoBehaviour
         onLeverPulled?.Invoke();
         onInteractionFinished?.Invoke();
         _cameraController.StopInspection();
+        if (isResetable == true)
+        {
+            StartCoroutine(LeverReset());
+        }
+    }
+
+    IEnumerator LeverReset()
+    {
+        yield return new WaitForSeconds(resetSeconds);
+        currentPull = minPull;
     }
 
 }
