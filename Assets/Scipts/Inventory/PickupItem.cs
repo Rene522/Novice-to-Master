@@ -21,7 +21,7 @@ public class PickupItem : Interactable
 
     void OnCollisionEnter(Collision collision)
     {
-        Debug.Log(name + " hit " + collision.collider.name + " on layer " + LayerMask.LayerToName(collision.collider.gameObject.layer));
+        Debug.Log(name + " hit " + collision.collider.name + " on the layer " + LayerMask.LayerToName(collision.collider.gameObject.layer));
         
         if (collision.collider.gameObject.layer == LayerMask.NameToLayer("Terrain"))
         {
