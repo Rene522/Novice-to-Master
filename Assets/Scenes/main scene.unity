@@ -28167,7 +28167,7 @@ GameObject:
   - component: {fileID: 311566108}
   - component: {fileID: 311566107}
   - component: {fileID: 311566106}
-  m_Layer: 8
+  m_Layer: 0
   m_Name: Capsule
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -129090,7 +129090,7 @@ GameObject:
   - component: {fileID: 1531794088}
   - component: {fileID: 1531794087}
   - component: {fileID: 1531794092}
-  m_Layer: 8
+  m_Layer: 0
   m_Name: PlayerCapsule
   m_TagString: Player
   m_Icon: {fileID: 0}
