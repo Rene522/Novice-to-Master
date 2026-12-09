@@ -20,6 +20,7 @@ public class TestPlace : Interactable
     [SerializeField] public Rigidbody rb;
 
     public bool itemPlaced = false;
+    [SerializeField] private TestPuzzle TestPuzzle;
 
 
     void Update()
@@ -98,7 +99,18 @@ public class TestPlace : Interactable
             }
             else
             {
+                Debug.Log("nO");
+            }
+
+            if(TestPuzzle != null)
+            {
+                TestPuzzle.CheckItem();
+            }
+            else
+            {
+                Debug.Log("nO");
                 return;
+                
             }
             
         }

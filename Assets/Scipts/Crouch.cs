@@ -28,19 +28,36 @@ public class Crouch : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(!inputs || !playerInput || !playerController)
+        if (!inputs || !playerInput || !playerController)
         {
             return;
         }
 
         if (inputs.crouch)
         {
-            isCrouching = true;
-        }
+            if (isCrouching)
+            {
 
-        if (!inputs.crouch && isCrouching)
-        {
-            isCrouching = false;
+                float standing = defaultHeight - crouchHeight;
+
+                Vector3 rayOrigin = new Vector3(playerCollider.bounds.center.x, playerCollider.bounds.max.y, playerCollider.bounds.center.z);
+
+                Vector3 rayDirection = Vector3.up;
+
+                if (!Physics.Raycast(rayOrigin, rayDirection, standing))
+                {
+                    isCrouching = false;
+                }
+
+                Debug.DrawRay(rayOrigin, rayDirection * standing, Color.red);
+            }
+            else
+            {
+
+                isCrouching = true;
+            }
+
+            inputs.crouch = false;
         }
 
         if (isCrouching)
@@ -55,8 +72,7 @@ public class Crouch : MonoBehaviour
             }
 
         }
-
-        if (!isCrouching)
+        else
         {
             playerController.height = Mathf.MoveTowards(playerController.height, defaultHeight, crouchSpeed * Time.deltaTime);
             playerCollider.height = Mathf.MoveTowards(playerCollider.height, defaultHeight, crouchSpeed * Time.deltaTime);
@@ -66,5 +82,6 @@ public class Crouch : MonoBehaviour
                 playerCollider.height = defaultHeight;
             }
         }
+
     }
 }
